@@ -1,0 +1,45 @@
+/* Footer Custom Styles */
+.site-footer {
+    background: linear-gradient(90deg, #f8f9fa 60%, #f3e6e6 100%);
+    border-top: 2px solid #d2a6a6;
+    font-size: 1em;
+}
+.site-footer h2, .site-footer h5 {
+    color: #b97a7a;
+    letter-spacing: 1px;
+}
+.site-footer .footer-link {
+    color: #444;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+.site-footer .footer-link:hover {
+    color: #b97a7a;
+    text-decoration: underline;
+}
+.site-footer .form-control {
+    border-radius: 6px;
+    border: 1px solid #d2a6a6;
+}
+.site-footer .btn {
+    border-radius: 6px;
+    font-weight: bold;
+    box-shadow: none;
+}
+.site-footer .fa-map-marker-alt,
+.site-footer .fa-envelope,
+.site-footer .fa-phone {
+    color: #b97a7a;
+}
+.site-footer small {
+    color: #888;
+}
+.site-footer .social-icons a {
+    color: #b97a7a;
+    margin-right: 10px;
+    font-size: 1.2em;
+    transition: color 0.2s;
+}
+.site-footer .social-icons a:hover {
+    color: #444;
+}

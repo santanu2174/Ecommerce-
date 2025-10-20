@@ -1,0 +1,16 @@
+/* Frontend custom styles for ecom12 */
+body {
+    font-family: 'Roboto', Arial, sans-serif;
+    background: #f8f9fa;
+}
+
+.carousel-caption h2 {
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.carousel-caption p {
+    font-size: 1.25rem;
+}
+
+/* Add more custom styles as needed */
